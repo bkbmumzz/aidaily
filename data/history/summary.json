@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-03",
     "2026-12-02",
     "2026-12-01",
     "2026-11-30",
@@ -88,13 +89,12 @@
     "2026-09-02",
     "2026-09-01",
     "2026-08-31",
-    "2026-08-29",
-    "2026-08-28"
+    "2026-08-29"
   ],
-  "latest_date": "2026-12-02",
-  "latest_repo_count": 354,
-  "latest_issue_count": 40,
-  "updated_at": "2026-12-02T17:13:52.439768",
+  "latest_date": "2026-12-03",
+  "latest_repo_count": 355,
+  "latest_issue_count": 39,
+  "updated_at": "2026-12-03T21:19:13.799816",
   "daily_stats": {
     "2026-06-02": {
       "repo_count": 352,
@@ -10068,6 +10068,63 @@
           "name": "cursor/plugins",
           "stars": 21018,
           "stars_today": 232
+        }
+      ]
+    },
+    "2026-12-03": {
+      "repo_count": 355,
+      "issue_count": 39,
+      "trending_languages": [
+        "daily",
+        "weekly",
+        "monthly",
+        "python_daily",
+        "python_weekly",
+        "python_monthly",
+        "javascript_daily",
+        "javascript_weekly",
+        "javascript_monthly",
+        "typescript_daily",
+        "typescript_weekly",
+        "typescript_monthly",
+        "go_daily",
+        "go_weekly",
+        "go_monthly",
+        "rust_daily",
+        "rust_weekly",
+        "rust_monthly",
+        "java_daily",
+        "java_weekly",
+        "java_monthly",
+        "c++_daily",
+        "c++_weekly",
+        "c++_monthly"
+      ],
+      "top_repos": [
+        {
+          "name": "elementalsouls/Claude-BugHunter",
+          "stars": 34331,
+          "stars_today": 1418
+        },
+        {
+          "name": "obra/superpowers",
+          "stars": 332196,
+          "stars_today": 906
+        },
+        {
+          "name": "HKUDS/CLI-Anything",
+          "stars": 70473,
+          "stars_today": 588
+        },
+        {
+          "name": "jingyaogong/minimind",
+          "stars": 75255,
+          "stars_today": 512
+        },
+        {
+          "name": "cursor/plugins",
+          "stars": 21348,
+          "stars_today": 287
         }
       ]
     }
