@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-06",
     "2026-12-05",
     "2026-12-04",
     "2026-12-03",
@@ -88,13 +89,12 @@
     "2026-09-05",
     "2026-09-04",
     "2026-09-03",
-    "2026-09-02",
-    "2026-09-01"
+    "2026-09-02"
   ],
-  "latest_date": "2026-12-05",
-  "latest_repo_count": 340,
+  "latest_date": "2026-12-06",
+  "latest_repo_count": 317,
   "latest_issue_count": 40,
-  "updated_at": "2026-12-05T03:17:48.930846",
+  "updated_at": "2026-12-06T02:56:49.268981",
   "daily_stats": {
     "2026-06-02": {
       "repo_count": 352,
@@ -10239,6 +10239,63 @@
           "name": "Universidade-Livre/ciencia-da-computacao",
           "stars": 21334,
           "stars_today": 59
+        }
+      ]
+    },
+    "2026-12-06": {
+      "repo_count": 317,
+      "issue_count": 40,
+      "trending_languages": [
+        "daily",
+        "weekly",
+        "monthly",
+        "python_daily",
+        "python_weekly",
+        "python_monthly",
+        "javascript_daily",
+        "javascript_weekly",
+        "javascript_monthly",
+        "typescript_daily",
+        "typescript_weekly",
+        "typescript_monthly",
+        "go_daily",
+        "go_weekly",
+        "go_monthly",
+        "rust_daily",
+        "rust_weekly",
+        "rust_monthly",
+        "java_daily",
+        "java_weekly",
+        "java_monthly",
+        "c++_daily",
+        "c++_weekly",
+        "c++_monthly"
+      ],
+      "top_repos": [
+        {
+          "name": "Infisical/infisical",
+          "stars": 32019,
+          "stars_today": 499
+        },
+        {
+          "name": "jundot/omlx",
+          "stars": 24510,
+          "stars_today": 81
+        },
+        {
+          "name": "unslothai/unsloth",
+          "stars": 81258,
+          "stars_today": 181
+        },
+        {
+          "name": "mattpocock/skills",
+          "stars": 340561,
+          "stars_today": 1125
+        },
+        {
+          "name": "bitcoin/bitcoin",
+          "stars": 91328,
+          "stars_today": 307
         }
       ]
     }
