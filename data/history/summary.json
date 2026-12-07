@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-07",
     "2026-12-06",
     "2026-12-05",
     "2026-12-04",
@@ -88,13 +89,12 @@
     "2026-09-06",
     "2026-09-05",
     "2026-09-04",
-    "2026-09-03",
-    "2026-09-02"
+    "2026-09-03"
   ],
-  "latest_date": "2026-12-06",
-  "latest_repo_count": 317,
+  "latest_date": "2026-12-07",
+  "latest_repo_count": 314,
   "latest_issue_count": 40,
-  "updated_at": "2026-12-06T02:56:49.268981",
+  "updated_at": "2026-12-07T02:59:27.587555",
   "daily_stats": {
     "2026-06-02": {
       "repo_count": 352,
@@ -10296,6 +10296,63 @@
           "name": "bitcoin/bitcoin",
           "stars": 91328,
           "stars_today": 307
+        }
+      ]
+    },
+    "2026-12-07": {
+      "repo_count": 314,
+      "issue_count": 40,
+      "trending_languages": [
+        "daily",
+        "weekly",
+        "monthly",
+        "python_daily",
+        "python_weekly",
+        "python_monthly",
+        "javascript_daily",
+        "javascript_weekly",
+        "javascript_monthly",
+        "typescript_daily",
+        "typescript_weekly",
+        "typescript_monthly",
+        "go_daily",
+        "go_weekly",
+        "go_monthly",
+        "rust_daily",
+        "rust_weekly",
+        "rust_monthly",
+        "java_daily",
+        "java_weekly",
+        "java_monthly",
+        "c++_daily",
+        "c++_weekly",
+        "c++_monthly"
+      ],
+      "top_repos": [
+        {
+          "name": "Niko1221/Strata",
+          "stars": 54203,
+          "stars_today": 1170
+        },
+        {
+          "name": "bitcoin/bitcoin",
+          "stars": 91743,
+          "stars_today": 276
+        },
+        {
+          "name": "andrewyng/openworker",
+          "stars": 21449,
+          "stars_today": 427
+        },
+        {
+          "name": "jundot/omlx",
+          "stars": 24785,
+          "stars_today": 306
+        },
+        {
+          "name": "jesdga95/basalt",
+          "stars": 3483,
+          "stars_today": 304
         }
       ]
     }
