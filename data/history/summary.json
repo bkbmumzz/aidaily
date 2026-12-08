@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-08",
     "2026-12-07",
     "2026-12-06",
     "2026-12-05",
@@ -88,13 +89,12 @@
     "2026-09-07",
     "2026-09-06",
     "2026-09-05",
-    "2026-09-04",
-    "2026-09-03"
+    "2026-09-04"
   ],
-  "latest_date": "2026-12-07",
-  "latest_repo_count": 314,
+  "latest_date": "2026-12-08",
+  "latest_repo_count": 330,
   "latest_issue_count": 40,
-  "updated_at": "2026-12-07T02:59:27.587555",
+  "updated_at": "2026-12-08T07:24:25.349795",
   "daily_stats": {
     "2026-06-02": {
       "repo_count": 352,
@@ -10353,6 +10353,63 @@
           "name": "jesdga95/basalt",
           "stars": 3483,
           "stars_today": 304
+        }
+      ]
+    },
+    "2026-12-08": {
+      "repo_count": 330,
+      "issue_count": 40,
+      "trending_languages": [
+        "daily",
+        "weekly",
+        "monthly",
+        "python_daily",
+        "python_weekly",
+        "python_monthly",
+        "javascript_daily",
+        "javascript_weekly",
+        "javascript_monthly",
+        "typescript_daily",
+        "typescript_weekly",
+        "typescript_monthly",
+        "go_daily",
+        "go_weekly",
+        "go_monthly",
+        "rust_daily",
+        "rust_weekly",
+        "rust_monthly",
+        "java_daily",
+        "java_weekly",
+        "java_monthly",
+        "c++_daily",
+        "c++_weekly",
+        "c++_monthly"
+      ],
+      "top_repos": [
+        {
+          "name": "RinDig/icm-architect",
+          "stars": 9288,
+          "stars_today": 1293
+        },
+        {
+          "name": "Niko1221/Strata",
+          "stars": 56805,
+          "stars_today": 2852
+        },
+        {
+          "name": "bitcoin/bitcoin",
+          "stars": 92140,
+          "stars_today": 573
+        },
+        {
+          "name": "thesysdev/openui",
+          "stars": 20956,
+          "stars_today": 1306
+        },
+        {
+          "name": "Infisical/infisical",
+          "stars": 33207,
+          "stars_today": 582
         }
       ]
     }
