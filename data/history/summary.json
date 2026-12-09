@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-09",
     "2026-12-08",
     "2026-12-07",
     "2026-12-06",
@@ -88,13 +89,12 @@
     "2026-09-08",
     "2026-09-07",
     "2026-09-06",
-    "2026-09-05",
-    "2026-09-04"
+    "2026-09-05"
   ],
-  "latest_date": "2026-12-08",
-  "latest_repo_count": 330,
+  "latest_date": "2026-12-09",
+  "latest_repo_count": 333,
   "latest_issue_count": 40,
-  "updated_at": "2026-12-08T07:24:25.349795",
+  "updated_at": "2026-12-09T06:22:00.589645",
   "daily_stats": {
     "2026-06-02": {
       "repo_count": 352,
@@ -10410,6 +10410,63 @@
           "name": "Infisical/infisical",
           "stars": 33207,
           "stars_today": 582
+        }
+      ]
+    },
+    "2026-12-09": {
+      "repo_count": 333,
+      "issue_count": 40,
+      "trending_languages": [
+        "daily",
+        "weekly",
+        "monthly",
+        "python_daily",
+        "python_weekly",
+        "python_monthly",
+        "javascript_daily",
+        "javascript_weekly",
+        "javascript_monthly",
+        "typescript_daily",
+        "typescript_weekly",
+        "typescript_monthly",
+        "go_daily",
+        "go_weekly",
+        "go_monthly",
+        "rust_daily",
+        "rust_weekly",
+        "rust_monthly",
+        "java_daily",
+        "java_weekly",
+        "java_monthly",
+        "c++_daily",
+        "c++_weekly",
+        "c++_monthly"
+      ],
+      "top_repos": [
+        {
+          "name": "ChromeDevTools/chrome-devtools-mcp",
+          "stars": 62390,
+          "stars_today": 398
+        },
+        {
+          "name": "helm/helm",
+          "stars": 30778,
+          "stars_today": 23
+        },
+        {
+          "name": "RinDig/icm-architect",
+          "stars": 10206,
+          "stars_today": 1709
+        },
+        {
+          "name": "ruvnet/ruflo",
+          "stars": 83510,
+          "stars_today": 129
+        },
+        {
+          "name": "prettier/prettier",
+          "stars": 52754,
+          "stars_today": 19
         }
       ]
     }
