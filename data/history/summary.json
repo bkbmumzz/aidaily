@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-10",
     "2026-12-09",
     "2026-12-08",
     "2026-12-07",
@@ -88,13 +89,12 @@
     "2026-09-09",
     "2026-09-08",
     "2026-09-07",
-    "2026-09-06",
-    "2026-09-05"
+    "2026-09-06"
   ],
-  "latest_date": "2026-12-09",
-  "latest_repo_count": 333,
+  "latest_date": "2026-12-10",
+  "latest_repo_count": 334,
   "latest_issue_count": 40,
-  "updated_at": "2026-12-09T06:22:00.589645",
+  "updated_at": "2026-12-10T10:07:55.290095",
   "daily_stats": {
     "2026-06-02": {
       "repo_count": 352,
@@ -10467,6 +10467,63 @@
           "name": "prettier/prettier",
           "stars": 52754,
           "stars_today": 19
+        }
+      ]
+    },
+    "2026-12-10": {
+      "repo_count": 334,
+      "issue_count": 40,
+      "trending_languages": [
+        "daily",
+        "weekly",
+        "monthly",
+        "python_daily",
+        "python_weekly",
+        "python_monthly",
+        "javascript_daily",
+        "javascript_weekly",
+        "javascript_monthly",
+        "typescript_daily",
+        "typescript_weekly",
+        "typescript_monthly",
+        "go_daily",
+        "go_weekly",
+        "go_monthly",
+        "rust_daily",
+        "rust_weekly",
+        "rust_monthly",
+        "java_daily",
+        "java_weekly",
+        "java_monthly",
+        "c++_daily",
+        "c++_weekly",
+        "c++_monthly"
+      ],
+      "top_repos": [
+        {
+          "name": "magnitudedev/magnitude",
+          "stars": 15558,
+          "stars_today": 1598
+        },
+        {
+          "name": "BitterSecurity/Decepticon",
+          "stars": 10329,
+          "stars_today": 601
+        },
+        {
+          "name": "unslothai/unsloth",
+          "stars": 83058,
+          "stars_today": 344
+        },
+        {
+          "name": "hindsightai/hindsight",
+          "stars": 68937,
+          "stars_today": 1573
+        },
+        {
+          "name": "ruvnet/ruflo",
+          "stars": 83968,
+          "stars_today": 465
         }
       ]
     }
