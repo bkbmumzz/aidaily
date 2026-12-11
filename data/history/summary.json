@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-11",
     "2026-12-10",
     "2026-12-09",
     "2026-12-08",
@@ -88,13 +89,12 @@
     "2026-09-10",
     "2026-09-09",
     "2026-09-08",
-    "2026-09-07",
-    "2026-09-06"
+    "2026-09-07"
   ],
-  "latest_date": "2026-12-10",
-  "latest_repo_count": 334,
+  "latest_date": "2026-12-11",
+  "latest_repo_count": 340,
   "latest_issue_count": 40,
-  "updated_at": "2026-12-10T10:07:55.290095",
+  "updated_at": "2026-12-11T11:22:14.017083",
   "daily_stats": {
     "2026-06-02": {
       "repo_count": 352,
@@ -10524,6 +10524,63 @@
           "name": "ruvnet/ruflo",
           "stars": 83968,
           "stars_today": 465
+        }
+      ]
+    },
+    "2026-12-11": {
+      "repo_count": 340,
+      "issue_count": 40,
+      "trending_languages": [
+        "daily",
+        "weekly",
+        "monthly",
+        "python_daily",
+        "python_weekly",
+        "python_monthly",
+        "javascript_daily",
+        "javascript_weekly",
+        "javascript_monthly",
+        "typescript_daily",
+        "typescript_weekly",
+        "typescript_monthly",
+        "go_daily",
+        "go_weekly",
+        "go_monthly",
+        "rust_daily",
+        "rust_weekly",
+        "rust_monthly",
+        "java_daily",
+        "java_weekly",
+        "java_monthly",
+        "c++_daily",
+        "c++_weekly",
+        "c++_monthly"
+      ],
+      "top_repos": [
+        {
+          "name": "mksglu/context-mode",
+          "stars": 36097,
+          "stars_today": 469
+        },
+        {
+          "name": "cloudflare/security-audit-skill",
+          "stars": 84392,
+          "stars_today": 453
+        },
+        {
+          "name": "langbot-app/LangBot",
+          "stars": 22587,
+          "stars_today": 1555
+        },
+        {
+          "name": "koala73/worldmonitor",
+          "stars": 92610,
+          "stars_today": 673
+        },
+        {
+          "name": "KKKKhazix/khazix-skills",
+          "stars": 23308,
+          "stars_today": 175
         }
       ]
     }
