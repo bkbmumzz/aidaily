@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-12",
     "2026-12-11",
     "2026-12-10",
     "2026-12-09",
@@ -88,13 +89,12 @@
     "2026-09-11",
     "2026-09-10",
     "2026-09-09",
-    "2026-09-08",
-    "2026-09-07"
+    "2026-09-08"
   ],
-  "latest_date": "2026-12-11",
-  "latest_repo_count": 340,
+  "latest_date": "2026-12-12",
+  "latest_repo_count": 338,
   "latest_issue_count": 40,
-  "updated_at": "2026-12-11T11:22:14.017083",
+  "updated_at": "2026-12-12T11:41:44.920097",
   "daily_stats": {
     "2026-06-02": {
       "repo_count": 352,
@@ -10581,6 +10581,63 @@
           "name": "KKKKhazix/khazix-skills",
           "stars": 23308,
           "stars_today": 175
+        }
+      ]
+    },
+    "2026-12-12": {
+      "repo_count": 338,
+      "issue_count": 40,
+      "trending_languages": [
+        "daily",
+        "weekly",
+        "monthly",
+        "python_daily",
+        "python_weekly",
+        "python_monthly",
+        "javascript_daily",
+        "javascript_weekly",
+        "javascript_monthly",
+        "typescript_daily",
+        "typescript_weekly",
+        "typescript_monthly",
+        "go_daily",
+        "go_weekly",
+        "go_monthly",
+        "rust_daily",
+        "rust_weekly",
+        "rust_monthly",
+        "java_daily",
+        "java_weekly",
+        "java_monthly",
+        "c++_daily",
+        "c++_weekly",
+        "c++_monthly"
+      ],
+      "top_repos": [
+        {
+          "name": "mksglu/context-mode",
+          "stars": 37353,
+          "stars_today": 1273
+        },
+        {
+          "name": "zed-industries/gpui",
+          "stars": 5677,
+          "stars_today": 648
+        },
+        {
+          "name": "langbot-app/LangBot",
+          "stars": 23497,
+          "stars_today": 926
+        },
+        {
+          "name": "BaaRai/ARTEX",
+          "stars": 38504,
+          "stars_today": 1501
+        },
+        {
+          "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+          "stars": 2135,
+          "stars_today": 108
         }
       ]
     }
