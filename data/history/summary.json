@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-14",
     "2026-12-13",
     "2026-12-12",
     "2026-12-11",
@@ -88,13 +89,12 @@
     "2026-09-13",
     "2026-09-12",
     "2026-09-11",
-    "2026-09-10",
-    "2026-09-09"
+    "2026-09-10"
   ],
-  "latest_date": "2026-12-13",
-  "latest_repo_count": 338,
+  "latest_date": "2026-12-14",
+  "latest_repo_count": 325,
   "latest_issue_count": 40,
-  "updated_at": "2026-12-13T09:25:21.702025",
+  "updated_at": "2026-12-14T09:49:48.604457",
   "daily_stats": {
     "2026-06-02": {
       "repo_count": 352,
@@ -10695,6 +10695,63 @@
           "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
           "stars": 2230,
           "stars_today": 108
+        }
+      ]
+    },
+    "2026-12-14": {
+      "repo_count": 325,
+      "issue_count": 40,
+      "trending_languages": [
+        "daily",
+        "weekly",
+        "monthly",
+        "python_daily",
+        "python_weekly",
+        "python_monthly",
+        "javascript_daily",
+        "javascript_weekly",
+        "javascript_monthly",
+        "typescript_daily",
+        "typescript_weekly",
+        "typescript_monthly",
+        "go_daily",
+        "go_weekly",
+        "go_monthly",
+        "rust_daily",
+        "rust_weekly",
+        "rust_monthly",
+        "java_daily",
+        "java_weekly",
+        "java_monthly",
+        "c++_daily",
+        "c++_weekly",
+        "c++_monthly"
+      ],
+      "top_repos": [
+        {
+          "name": "mksglu/context-mode",
+          "stars": 39746,
+          "stars_today": 1059
+        },
+        {
+          "name": "DietrichGebert/ponytail",
+          "stars": 212712,
+          "stars_today": 1316
+        },
+        {
+          "name": "cloudflare/security-audit-skill",
+          "stars": 87372,
+          "stars_today": 820
+        },
+        {
+          "name": "twobirdsfly/Hentai-Park",
+          "stars": 13618,
+          "stars_today": 1646
+        },
+        {
+          "name": "koala73/worldmonitor",
+          "stars": 94573,
+          "stars_today": 604
         }
       ]
     }
