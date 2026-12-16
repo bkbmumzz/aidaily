@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-16",
     "2026-12-15",
     "2026-12-14",
     "2026-12-13",
@@ -88,13 +89,12 @@
     "2026-09-17",
     "2026-09-15",
     "2026-09-13",
-    "2026-09-12",
-    "2026-09-11"
+    "2026-09-12"
   ],
-  "latest_date": "2026-12-15",
-  "latest_repo_count": 335,
+  "latest_date": "2026-12-16",
+  "latest_repo_count": 334,
   "latest_issue_count": 40,
-  "updated_at": "2026-12-15T15:55:17.320296",
+  "updated_at": "2026-12-16T09:42:58.548975",
   "daily_stats": {
     "2026-06-02": {
       "repo_count": 352,
@@ -10809,6 +10809,63 @@
           "name": "twobirdsfly/Hentai-Park",
           "stars": 17047,
           "stars_today": 2655
+        }
+      ]
+    },
+    "2026-12-16": {
+      "repo_count": 334,
+      "issue_count": 40,
+      "trending_languages": [
+        "daily",
+        "weekly",
+        "monthly",
+        "python_daily",
+        "python_weekly",
+        "python_monthly",
+        "javascript_daily",
+        "javascript_weekly",
+        "javascript_monthly",
+        "typescript_daily",
+        "typescript_weekly",
+        "typescript_monthly",
+        "go_daily",
+        "go_weekly",
+        "go_monthly",
+        "rust_daily",
+        "rust_weekly",
+        "rust_monthly",
+        "java_daily",
+        "java_weekly",
+        "java_monthly",
+        "c++_daily",
+        "c++_weekly",
+        "c++_monthly"
+      ],
+      "top_repos": [
+        {
+          "name": "BitterSecurity/Decepticon",
+          "stars": 16984,
+          "stars_today": 1685
+        },
+        {
+          "name": "heygen-com/hyperframes",
+          "stars": 107625,
+          "stars_today": 3193
+        },
+        {
+          "name": "NousResearch/hermes-agent",
+          "stars": 273298,
+          "stars_today": 672
+        },
+        {
+          "name": "horizon-rust/horizon",
+          "stars": 14373,
+          "stars_today": 1216
+        },
+        {
+          "name": "twobirdsfly/Hentai-Park",
+          "stars": 18114,
+          "stars_today": 2654
         }
       ]
     }
