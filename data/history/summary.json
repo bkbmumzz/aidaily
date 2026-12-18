@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-18",
     "2026-12-17",
     "2026-12-16",
     "2026-12-15",
@@ -88,13 +89,12 @@
     "2026-09-19",
     "2026-09-18",
     "2026-09-17",
-    "2026-09-15",
-    "2026-09-13"
+    "2026-09-15"
   ],
-  "latest_date": "2026-12-17",
-  "latest_repo_count": 336,
+  "latest_date": "2026-12-18",
+  "latest_repo_count": 342,
   "latest_issue_count": 40,
-  "updated_at": "2026-12-17T02:01:27.408137",
+  "updated_at": "2026-12-18T01:12:19.586609",
   "daily_stats": {
     "2026-06-02": {
       "repo_count": 352,
@@ -10923,6 +10923,63 @@
           "name": "mattpocock/skills",
           "stars": 349676,
           "stars_today": 1313
+        }
+      ]
+    },
+    "2026-12-18": {
+      "repo_count": 342,
+      "issue_count": 40,
+      "trending_languages": [
+        "daily",
+        "weekly",
+        "monthly",
+        "python_daily",
+        "python_weekly",
+        "python_monthly",
+        "javascript_daily",
+        "javascript_weekly",
+        "javascript_monthly",
+        "typescript_daily",
+        "typescript_weekly",
+        "typescript_monthly",
+        "go_daily",
+        "go_weekly",
+        "go_monthly",
+        "rust_daily",
+        "rust_weekly",
+        "rust_monthly",
+        "java_daily",
+        "java_weekly",
+        "java_monthly",
+        "c++_daily",
+        "c++_weekly",
+        "c++_monthly"
+      ],
+      "top_repos": [
+        {
+          "name": "openai/plugins",
+          "stars": 11259,
+          "stars_today": 1248
+        },
+        {
+          "name": "mattpocock/skills",
+          "stars": 350862,
+          "stars_today": 1347
+        },
+        {
+          "name": "shanraisshan/claude-code-best-practice",
+          "stars": 72522,
+          "stars_today": 1265
+        },
+        {
+          "name": "google-gemini/gemini-skills",
+          "stars": 5963,
+          "stars_today": 265
+        },
+        {
+          "name": "danieldaeschle/rusty-teams",
+          "stars": 3065,
+          "stars_today": 670
         }
       ]
     }
