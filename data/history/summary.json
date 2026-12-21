@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-21",
     "2026-12-20",
     "2026-12-19",
     "2026-12-18",
@@ -88,13 +89,12 @@
     "2026-09-24",
     "2026-09-22",
     "2026-09-20",
-    "2026-09-19",
-    "2026-09-18"
+    "2026-09-19"
   ],
-  "latest_date": "2026-12-20",
-  "latest_repo_count": 344,
+  "latest_date": "2026-12-21",
+  "latest_repo_count": 341,
   "latest_issue_count": 40,
-  "updated_at": "2026-12-20T00:23:50.842217",
+  "updated_at": "2026-12-21T00:54:29.978791",
   "daily_stats": {
     "2026-06-02": {
       "repo_count": 352,
@@ -11094,6 +11094,63 @@
           "name": "mattpocock/skills",
           "stars": 353052,
           "stars_today": 1170
+        }
+      ]
+    },
+    "2026-12-21": {
+      "repo_count": 341,
+      "issue_count": 40,
+      "trending_languages": [
+        "daily",
+        "weekly",
+        "monthly",
+        "python_daily",
+        "python_weekly",
+        "python_monthly",
+        "javascript_daily",
+        "javascript_weekly",
+        "javascript_monthly",
+        "typescript_daily",
+        "typescript_weekly",
+        "typescript_monthly",
+        "go_daily",
+        "go_weekly",
+        "go_monthly",
+        "rust_daily",
+        "rust_weekly",
+        "rust_monthly",
+        "java_daily",
+        "java_weekly",
+        "java_monthly",
+        "c++_daily",
+        "c++_weekly",
+        "c++_monthly"
+      ],
+      "top_repos": [
+        {
+          "name": "google/GNM",
+          "stars": 4236,
+          "stars_today": 1240
+        },
+        {
+          "name": "HiveForensics-AI/knolo-core",
+          "stars": 816,
+          "stars_today": 327
+        },
+        {
+          "name": "Leonxlnx/cinetic",
+          "stars": 6876,
+          "stars_today": 1369
+        },
+        {
+          "name": "ag-ui-protocol/ag-ui",
+          "stars": 23345,
+          "stars_today": 57
+        },
+        {
+          "name": "1jehuang/jcode",
+          "stars": 23058,
+          "stars_today": 180
         }
       ]
     }
