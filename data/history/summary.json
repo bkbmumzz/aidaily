@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-23",
     "2026-12-22",
     "2026-12-21",
     "2026-12-20",
@@ -88,13 +89,12 @@
     "2026-09-26",
     "2026-09-25",
     "2026-09-24",
-    "2026-09-22",
-    "2026-09-20"
+    "2026-09-22"
   ],
-  "latest_date": "2026-12-22",
-  "latest_repo_count": 338,
+  "latest_date": "2026-12-23",
+  "latest_repo_count": 358,
   "latest_issue_count": 40,
-  "updated_at": "2026-12-22T03:00:01.782887",
+  "updated_at": "2026-12-23T01:57:19.568137",
   "daily_stats": {
     "2026-06-02": {
       "repo_count": 352,
@@ -11208,6 +11208,63 @@
           "name": "debpalash/VoiceStudio",
           "stars": 133296,
           "stars_today": 1640
+        }
+      ]
+    },
+    "2026-12-23": {
+      "repo_count": 358,
+      "issue_count": 40,
+      "trending_languages": [
+        "daily",
+        "weekly",
+        "monthly",
+        "python_daily",
+        "python_weekly",
+        "python_monthly",
+        "javascript_daily",
+        "javascript_weekly",
+        "javascript_monthly",
+        "typescript_daily",
+        "typescript_weekly",
+        "typescript_monthly",
+        "go_daily",
+        "go_weekly",
+        "go_monthly",
+        "rust_daily",
+        "rust_weekly",
+        "rust_monthly",
+        "java_daily",
+        "java_weekly",
+        "java_monthly",
+        "c++_daily",
+        "c++_weekly",
+        "c++_monthly"
+      ],
+      "top_repos": [
+        {
+          "name": "NVIDIA/NOCA",
+          "stars": 8909,
+          "stars_today": 2518
+        },
+        {
+          "name": "google/GNM",
+          "stars": 8270,
+          "stars_today": 2312
+        },
+        {
+          "name": "deepseek-ai/3FS",
+          "stars": 12159,
+          "stars_today": 568
+        },
+        {
+          "name": "kalil0321/reverse-api-engineer",
+          "stars": 7929,
+          "stars_today": 324
+        },
+        {
+          "name": "google/skills",
+          "stars": 26758,
+          "stars_today": 117
         }
       ]
     }
