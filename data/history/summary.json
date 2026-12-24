@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-24",
     "2026-12-23",
     "2026-12-22",
     "2026-12-21",
@@ -88,13 +89,12 @@
     "2026-09-27",
     "2026-09-26",
     "2026-09-25",
-    "2026-09-24",
-    "2026-09-22"
+    "2026-09-24"
   ],
-  "latest_date": "2026-12-23",
-  "latest_repo_count": 358,
+  "latest_date": "2026-12-24",
+  "latest_repo_count": 369,
   "latest_issue_count": 40,
-  "updated_at": "2026-12-23T01:57:19.568137",
+  "updated_at": "2026-12-24T02:12:10.360496",
   "daily_stats": {
     "2026-06-02": {
       "repo_count": 352,
@@ -11265,6 +11265,63 @@
           "name": "google/skills",
           "stars": 26758,
           "stars_today": 117
+        }
+      ]
+    },
+    "2026-12-24": {
+      "repo_count": 369,
+      "issue_count": 40,
+      "trending_languages": [
+        "daily",
+        "weekly",
+        "monthly",
+        "python_daily",
+        "python_weekly",
+        "python_monthly",
+        "javascript_daily",
+        "javascript_weekly",
+        "javascript_monthly",
+        "typescript_daily",
+        "typescript_weekly",
+        "typescript_monthly",
+        "go_daily",
+        "go_weekly",
+        "go_monthly",
+        "rust_daily",
+        "rust_weekly",
+        "rust_monthly",
+        "java_daily",
+        "java_weekly",
+        "java_monthly",
+        "c++_daily",
+        "c++_weekly",
+        "c++_monthly"
+      ],
+      "top_repos": [
+        {
+          "name": "mlflow/mlflow",
+          "stars": 29533,
+          "stars_today": 14
+        },
+        {
+          "name": "pydantic/pydantic",
+          "stars": 30179,
+          "stars_today": 34
+        },
+        {
+          "name": "apache/kafka",
+          "stars": 34461,
+          "stars_today": 17
+        },
+        {
+          "name": "solidjs/solid",
+          "stars": 37200,
+          "stars_today": 1
+        },
+        {
+          "name": "sveltejs/svelte",
+          "stars": 90243,
+          "stars_today": 24
         }
       ]
     }
