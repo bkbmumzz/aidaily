@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-25",
     "2026-12-24",
     "2026-12-23",
     "2026-12-22",
@@ -88,13 +89,12 @@
     "2026-09-28",
     "2026-09-27",
     "2026-09-26",
-    "2026-09-25",
-    "2026-09-24"
+    "2026-09-25"
   ],
-  "latest_date": "2026-12-24",
-  "latest_repo_count": 369,
+  "latest_date": "2026-12-25",
+  "latest_repo_count": 373,
   "latest_issue_count": 40,
-  "updated_at": "2026-12-24T02:12:10.360496",
+  "updated_at": "2026-12-25T02:06:02.311521",
   "daily_stats": {
     "2026-06-02": {
       "repo_count": 352,
@@ -11322,6 +11322,63 @@
           "name": "sveltejs/svelte",
           "stars": 90243,
           "stars_today": 24
+        }
+      ]
+    },
+    "2026-12-25": {
+      "repo_count": 373,
+      "issue_count": 40,
+      "trending_languages": [
+        "daily",
+        "weekly",
+        "monthly",
+        "python_daily",
+        "python_weekly",
+        "python_monthly",
+        "javascript_daily",
+        "javascript_weekly",
+        "javascript_monthly",
+        "typescript_daily",
+        "typescript_weekly",
+        "typescript_monthly",
+        "go_daily",
+        "go_weekly",
+        "go_monthly",
+        "rust_daily",
+        "rust_weekly",
+        "rust_monthly",
+        "java_daily",
+        "java_weekly",
+        "java_monthly",
+        "c++_daily",
+        "c++_weekly",
+        "c++_monthly"
+      ],
+      "top_repos": [
+        {
+          "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "stars": 170140,
+          "stars_today": 1251
+        },
+        {
+          "name": "google-gemini/demolab",
+          "stars": 9444,
+          "stars_today": 560
+        },
+        {
+          "name": "google/skills",
+          "stars": 27470,
+          "stars_today": 267
+        },
+        {
+          "name": "NVIDIA/NOCA",
+          "stars": 12358,
+          "stars_today": 1669
+        },
+        {
+          "name": "earendil-works/pi",
+          "stars": 129422,
+          "stars_today": 422
         }
       ]
     }
