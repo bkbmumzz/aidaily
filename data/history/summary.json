@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-27",
     "2026-12-26",
     "2026-12-25",
     "2026-12-24",
@@ -88,13 +89,12 @@
     "2026-09-30",
     "2026-09-29",
     "2026-09-28",
-    "2026-09-27",
-    "2026-09-26"
+    "2026-09-27"
   ],
-  "latest_date": "2026-12-26",
-  "latest_repo_count": 367,
+  "latest_date": "2026-12-27",
+  "latest_repo_count": 364,
   "latest_issue_count": 40,
-  "updated_at": "2026-12-26T02:00:37.150429",
+  "updated_at": "2026-12-27T01:10:03.690030",
   "daily_stats": {
     "2026-06-02": {
       "repo_count": 352,
@@ -11436,6 +11436,63 @@
           "name": "mlflow/mlflow",
           "stars": 30324,
           "stars_today": 69
+        }
+      ]
+    },
+    "2026-12-27": {
+      "repo_count": 364,
+      "issue_count": 40,
+      "trending_languages": [
+        "daily",
+        "weekly",
+        "monthly",
+        "python_daily",
+        "python_weekly",
+        "python_monthly",
+        "javascript_daily",
+        "javascript_weekly",
+        "javascript_monthly",
+        "typescript_daily",
+        "typescript_weekly",
+        "typescript_monthly",
+        "go_daily",
+        "go_weekly",
+        "go_monthly",
+        "rust_daily",
+        "rust_weekly",
+        "rust_monthly",
+        "java_daily",
+        "java_weekly",
+        "java_monthly",
+        "c++_daily",
+        "c++_weekly",
+        "c++_monthly"
+      ],
+      "top_repos": [
+        {
+          "name": "Thysrael/Horizon",
+          "stars": 19629,
+          "stars_today": 1276
+        },
+        {
+          "name": "0x0funky/agent-sprite-forge",
+          "stars": 8052,
+          "stars_today": 512
+        },
+        {
+          "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "stars": 173013,
+          "stars_today": 1299
+        },
+        {
+          "name": "google/or-tools",
+          "stars": 15325,
+          "stars_today": 207
+        },
+        {
+          "name": "kalil0321/reverse-api-engineer",
+          "stars": 12920,
+          "stars_today": 1380
         }
       ]
     }
