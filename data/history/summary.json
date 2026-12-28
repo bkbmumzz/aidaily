@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-28",
     "2026-12-27",
     "2026-12-26",
     "2026-12-25",
@@ -88,13 +89,12 @@
     "2026-10-01",
     "2026-09-30",
     "2026-09-29",
-    "2026-09-28",
-    "2026-09-27"
+    "2026-09-28"
   ],
-  "latest_date": "2026-12-27",
-  "latest_repo_count": 364,
+  "latest_date": "2026-12-28",
+  "latest_repo_count": 381,
   "latest_issue_count": 40,
-  "updated_at": "2026-12-27T01:10:03.690030",
+  "updated_at": "2026-12-28T01:55:53.769651",
   "daily_stats": {
     "2026-06-02": {
       "repo_count": 352,
@@ -11493,6 +11493,63 @@
           "name": "kalil0321/reverse-api-engineer",
           "stars": 12920,
           "stars_today": 1380
+        }
+      ]
+    },
+    "2026-12-28": {
+      "repo_count": 381,
+      "issue_count": 40,
+      "trending_languages": [
+        "daily",
+        "weekly",
+        "monthly",
+        "python_daily",
+        "python_weekly",
+        "python_monthly",
+        "javascript_daily",
+        "javascript_weekly",
+        "javascript_monthly",
+        "typescript_daily",
+        "typescript_weekly",
+        "typescript_monthly",
+        "go_daily",
+        "go_weekly",
+        "go_monthly",
+        "rust_daily",
+        "rust_weekly",
+        "rust_monthly",
+        "java_daily",
+        "java_weekly",
+        "java_monthly",
+        "c++_daily",
+        "c++_weekly",
+        "c++_monthly"
+      ],
+      "top_repos": [
+        {
+          "name": "Thysrael/Horizon",
+          "stars": 21143,
+          "stars_today": 1579
+        },
+        {
+          "name": "0x0funky/agent-sprite-forge",
+          "stars": 9109,
+          "stars_today": 770
+        },
+        {
+          "name": "Panniantong/Agent-Reach",
+          "stars": 126851,
+          "stars_today": 1913
+        },
+        {
+          "name": "sergebulaev/linkedin-skills",
+          "stars": 8110,
+          "stars_today": 675
+        },
+        {
+          "name": "google/or-tools",
+          "stars": 15994,
+          "stars_today": 649
         }
       ]
     }
