@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-30",
     "2026-12-29",
     "2026-12-28",
     "2026-12-27",
@@ -88,13 +89,12 @@
     "2026-10-03",
     "2026-10-02",
     "2026-10-01",
-    "2026-09-30",
-    "2026-09-29"
+    "2026-09-30"
   ],
-  "latest_date": "2026-12-29",
-  "latest_repo_count": 371,
+  "latest_date": "2026-12-30",
+  "latest_repo_count": 366,
   "latest_issue_count": 40,
-  "updated_at": "2026-12-29T04:07:42.588268",
+  "updated_at": "2026-12-30T02:23:47.489338",
   "daily_stats": {
     "2026-06-02": {
       "repo_count": 352,
@@ -11607,6 +11607,63 @@
           "name": "NVIDIA/warp",
           "stars": 8773,
           "stars_today": 680
+        }
+      ]
+    },
+    "2026-12-30": {
+      "repo_count": 366,
+      "issue_count": 40,
+      "trending_languages": [
+        "daily",
+        "weekly",
+        "monthly",
+        "python_daily",
+        "python_weekly",
+        "python_monthly",
+        "javascript_daily",
+        "javascript_weekly",
+        "javascript_monthly",
+        "typescript_daily",
+        "typescript_weekly",
+        "typescript_monthly",
+        "go_daily",
+        "go_weekly",
+        "go_monthly",
+        "rust_daily",
+        "rust_weekly",
+        "rust_monthly",
+        "java_daily",
+        "java_weekly",
+        "java_monthly",
+        "c++_daily",
+        "c++_weekly",
+        "c++_monthly"
+      ],
+      "top_repos": [
+        {
+          "name": "0x0funky/agent-sprite-forge",
+          "stars": 13220,
+          "stars_today": 2086
+        },
+        {
+          "name": "BitterSecurity/Decepticon",
+          "stars": 30520,
+          "stars_today": 2508
+        },
+        {
+          "name": "Thysrael/Horizon",
+          "stars": 23876,
+          "stars_today": 1197
+        },
+        {
+          "name": "thisnick/agent-wechat",
+          "stars": 5221,
+          "stars_today": 1877
+        },
+        {
+          "name": "shinyobjectz/raea",
+          "stars": 7924,
+          "stars_today": 295
         }
       ]
     }
