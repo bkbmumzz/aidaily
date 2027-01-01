@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2027-01-01",
     "2026-12-31",
     "2026-12-30",
     "2026-12-29",
@@ -88,13 +89,12 @@
     "2026-10-05",
     "2026-10-04",
     "2026-10-03",
-    "2026-10-02",
-    "2026-10-01"
+    "2026-10-02"
   ],
-  "latest_date": "2026-12-31",
-  "latest_repo_count": 337,
+  "latest_date": "2027-01-01",
+  "latest_repo_count": 338,
   "latest_issue_count": 40,
-  "updated_at": "2026-12-31T02:07:33.312666",
+  "updated_at": "2027-01-01T02:23:01.998932",
   "daily_stats": {
     "2026-06-02": {
       "repo_count": 352,
@@ -11721,6 +11721,63 @@
           "name": "pbakaus/impeccable",
           "stars": 134068,
           "stars_today": 1065
+        }
+      ]
+    },
+    "2027-01-01": {
+      "repo_count": 338,
+      "issue_count": 40,
+      "trending_languages": [
+        "daily",
+        "weekly",
+        "monthly",
+        "python_daily",
+        "python_weekly",
+        "python_monthly",
+        "javascript_daily",
+        "javascript_weekly",
+        "javascript_monthly",
+        "typescript_daily",
+        "typescript_weekly",
+        "typescript_monthly",
+        "go_daily",
+        "go_weekly",
+        "go_monthly",
+        "rust_daily",
+        "rust_weekly",
+        "rust_monthly",
+        "java_daily",
+        "java_weekly",
+        "java_monthly",
+        "c++_daily",
+        "c++_weekly",
+        "c++_monthly"
+      ],
+      "top_repos": [
+        {
+          "name": "0x0funky/agent-sprite-forge",
+          "stars": 15996,
+          "stars_today": 1260
+        },
+        {
+          "name": "mattpocock/skills",
+          "stars": 363648,
+          "stars_today": 1489
+        },
+        {
+          "name": "KeygraphHQ/shannon",
+          "stars": 56024,
+          "stars_today": 207
+        },
+        {
+          "name": "opendatalab/MinerU",
+          "stars": 90624,
+          "stars_today": 968
+        },
+        {
+          "name": "soxoj/maigret",
+          "stars": 42989,
+          "stars_today": 152
         }
       ]
     }
